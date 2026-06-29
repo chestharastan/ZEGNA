@@ -1,0 +1,6 @@
+{
+  "name": "Zegna",
+  "description": "A premium Scandinavian clothing boutique and custom tailoring atelier with an elegant modern design, lookbooks, custom suit tailoring, and smart style assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
